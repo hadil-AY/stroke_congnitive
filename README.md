@@ -20,6 +20,8 @@ Stroke Cognitive App
 
 flutter pub get
 flutter run
+
+
 الاختبارات
 
 flutter test
